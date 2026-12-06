@@ -28,21 +28,18 @@ The website contains the following pages:
 ## Project Structure
 
 Sahulat-Home-Services/
-│
-├── index.html
-├── services.html
-├── pricing.html
-├── about.html
-├── contact.html
-├── booking.html
-│
-├── css/
-│   └── style.css
-│
-├── images/
-│   └── Website images
-│
-└── README.md
+ 
+- index.html
+- services.html
+- pricing.html
+- about.html
+- contact.html
+- booking.html
+- css/
+    style.css
+- images/
+     Website images
+-README.md
 
 ## Design Features
 
